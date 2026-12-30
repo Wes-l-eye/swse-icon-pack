@@ -1,22 +1,13 @@
 # SWSE Icon Pack
 
-A Foundry VTT module with 103 pictures for the [Star Wars Saga Edition system](https://github.com/Wes-l-eye/Foundry-VTT-StarWars-SagaEdition):
-every class and destiny, and one for each kind of weapon, armor, equipment, background and talent.
+**You no longer need this module.** Its pictures are part of the
+[Star Wars Saga Edition system](https://github.com/Wes-l-eye/Foundry-VTT-StarWars-SagaEdition) since version 14.7.0.
 
-## Install
+1. Update the system to 14.7.0 or later.
+2. Open each world that uses this module once as GM, and turn the module off under **Manage Modules**.
+3. Uninstall the module.
 
-In Foundry, choose **Add-on Modules**, then **Install Module**, and paste this into the Manifest URL box:
-
-```
-https://raw.githubusercontent.com/Wes-l-eye/swse-icon-pack/main/module.json
-```
-
-## Use
-
-- New items get a picture when you create them or drag them from a compendium. You can turn this off in the module's settings.
-- To update items you already have, open the module's settings and press **Apply now**.
-
-Only stock Foundry and SWSE icons are replaced. Pictures you chose yourself are kept.
+Your items keep their pictures: the system switches them to its own copies. Pictures you chose yourself are not touched.
 
 ## About the art
 
