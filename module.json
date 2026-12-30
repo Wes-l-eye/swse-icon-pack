@@ -1,0 +1,30 @@
+{
+  "id": "swse-icon-pack",
+  "title": "SWSE Icon Pack",
+  "description": "Pictures for Star Wars Saga Edition classes, destinies, species, weapons, armor, equipment, backgrounds and talents.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Wes-l-eye",
+      "url": "https://github.com/Wes-l-eye"
+    }
+  ],
+  "esmodules": [
+    "scripts/icon-pack.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "swse",
+        "type": "system"
+      }
+    ]
+  },
+  "url": "https://github.com/Wes-l-eye/swse-icon-pack",
+  "manifest": "https://raw.githubusercontent.com/Wes-l-eye/swse-icon-pack/main/module.json",
+  "download": "https://github.com/Wes-l-eye/swse-icon-pack/archive/refs/tags/1.0.0.zip"
+}
